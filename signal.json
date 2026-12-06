@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T22:01:42.364453+00:00",
+  "generated_at_utc": "2026-12-06T03:09:49.681475+00:00",
   "pair": "WTI CRUDE OIL (CL=F)",
   "latest_price": 83.15,
   "day_change_pct": -0.07,
@@ -27,7 +27,7 @@
     {
       "key": "h4",
       "label": "4時間足",
-      "position_sigma": -0.95,
+      "position_sigma": -0.94,
       "momentum": "FLAT",
       "mid": 84.83,
       "upper": 88.38,
