@@ -216,21 +216,21 @@
       "take_profit": 76.65,
       "stop_loss": 77.01,
       "confidence": 87,
-      "status": "OPEN",
-      "closed_at_utc": null,
-      "closed_price": null,
-      "pnl_usd": null
+      "status": "LOSS",
+      "closed_at_utc": "2026-12-30T22:28:02.120314+00:00",
+      "closed_price": 77.43,
+      "pnl_usd": -0.63
     }
   ],
   "stats": {
-    "total_closed": 16,
+    "total_closed": 17,
     "wins": 10,
-    "losses": 6,
-    "win_rate_pct": 62.5,
+    "losses": 7,
+    "win_rate_pct": 58.8,
     "avg_win_usd": 1.09,
-    "avg_loss_usd": -0.99,
-    "profit_factor": 1.85,
-    "total_usd": 5.01
+    "avg_loss_usd": -0.94,
+    "profit_factor": 1.67,
+    "total_usd": 4.38
   },
-  "updated_at_utc": "2026-12-30T16:34:41.565002+00:00"
+  "updated_at_utc": "2026-12-30T22:28:02.120314+00:00"
 }
